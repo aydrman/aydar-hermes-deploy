@@ -1,0 +1,4 @@
+interface:
+  display_name: "Айдар | Hermes на VPS"
+  short_description: "Установка Hermes и настройка личного Telegram-бота"
+  default_prompt: "Используй $aydar-hermes-deploy, чтобы проверить готовность VPS и помочь мне настроить Hermes."
